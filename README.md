@@ -135,8 +135,8 @@ A secure Python password generator with a Tkinter GUI, customizable character op
 
 ### ⚡ Recent GitHub Activity
 
-- 💻 Pushed changes to `BMI-Calculator`
 - 💻 Pushed changes to `leetcode-solutions`
+- 💻 Pushed changes to `BMI-Calculator`
 
 > 🔄 This section is automatically updated from GitHub.
 
