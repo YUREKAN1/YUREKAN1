@@ -121,15 +121,15 @@ Advanced Python Weather Application using Tkinter and OpenWeatherMap API
 
 `Python` · ⭐ 0
 
+#### [blood-inventory-forecasting-donor-matching-system](https://github.com/YUREKAN1/blood-inventory-forecasting-donor-matching-system)
+
+Full-stack blood inventory forecasting and donor matching system built with FastAPI, React, and SQLite.
+
+`Python` · ⭐ 1
+
 #### [Random-Password-Generator](https://github.com/YUREKAN1/Random-Password-Generator)
 
 A secure Python password generator with a Tkinter GUI, customizable character options, password strength indicator, clipboard integration, and temporary password history using Python's secrets module.
-
-`Python` · ⭐ 0
-
-#### [leetcode-solutions](https://github.com/YUREKAN1/leetcode-solutions)
-
-My LeetCode problem solutions and DSA practice
 
 `Python` · ⭐ 0
 
