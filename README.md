@@ -109,17 +109,17 @@ Advanced Python BMI Calculator with Tkinter, SQLite and Matplotlib
 
 `Python` · ⭐ 0
 
-#### [Chat-Studio](https://github.com/YUREKAN1/Chat-Studio)
-
-A Python-based multi-user desktop chat application using TCP sockets and Tkinter.
-
-`Python` · ⭐ 0
-
 #### [blood-inventory-forecasting-donor-matching-system](https://github.com/YUREKAN1/blood-inventory-forecasting-donor-matching-system)
 
 Full-stack blood inventory forecasting and donor matching system built with FastAPI, React, and SQLite.
 
 `Python` · ⭐ 1
+
+#### [Chat-Studio](https://github.com/YUREKAN1/Chat-Studio)
+
+A Python-based multi-user desktop chat application using TCP sockets and Tkinter.
+
+`Python` · ⭐ 0
 
 #### [Weather-App](https://github.com/YUREKAN1/Weather-App)
 
